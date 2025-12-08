@@ -20,7 +20,7 @@ repository:
   # GitHub 仓库
   github:
     owner: "Little-100"
-    repo: "https://github.com/Little100/GayMCPackk"
+    repo: "https://github.com/Little100/GayMCPack"
     # API: https://api.github.com/repos/{owner}/{repo}/releases/latest
 
 # 图标文件(必须)
