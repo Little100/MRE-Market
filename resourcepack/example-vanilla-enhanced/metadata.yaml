@@ -34,5 +34,5 @@ repository:
     # API: https://api.github.com/repos/{owner}/{repo}/releases/latest
 
 # 图标文件(必须)
-# 请在同目录下放置 icon.png 文件
-icon: "icon.png"
+# 务必使用图床或者自己的服务器当作icon的来源，否则无法正常显示！
+icon: "https://example.com/icon.png"
