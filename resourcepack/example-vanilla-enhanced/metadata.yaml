@@ -1,0 +1,38 @@
+# MRE 资源包示例
+# 这是一个资源包的数据示例文件
+
+# 资源包名称
+name: "增强原版材质包"
+
+# 作者信息
+author: "Little_100"
+
+# 资源包版本
+version: "1.0.0"
+
+# 支持的 Minecraft 版本 仅正式版 x.x.x 格式
+minecraft_versions:
+  - "1.20.1"
+  - "1.20.2"
+  - "1.21.0"
+
+# 资源包描述
+description: "这是一个示例资源包，保持原版风格的同时提升视觉效果"
+
+# 仓库信息 至少填写一个，可以同时填写两个
+repository:
+  # Gitee 仓库
+  gitee:
+    owner: "little_100"
+    repo: "example-resourcepack"
+    # API: https://gitee.com/api/v5/repos/{owner}/{repo}/releases/latest
+  
+  # GitHub 仓库
+  github:
+    owner: "Little-100"
+    repo: "example-resourcepack"
+    # API: https://api.github.com/repos/{owner}/{repo}/releases/latest
+
+# 图标文件(必须)
+# 请在同目录下放置 icon.png 文件
+icon: "icon.png"

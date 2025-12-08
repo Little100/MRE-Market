@@ -1,0 +1,28 @@
+# 资源包名称
+name: "GayMCPack"
+
+# 作者信息
+author: "Little_100"
+
+# 资源包版本
+version: "1.0.0"
+
+minecraft_versions:
+  - "1.20.1"
+  - "1.20.2"
+  - "1.21.0"
+
+# 资源包描述
+description: "啊 看什么看 没见过测试用的材质包？"
+
+# 仓库信息 至少填写一个，可以同时填写两个
+repository:
+  # GitHub 仓库
+  github:
+    owner: "Little-100"
+    repo: "https://github.com/Little100/GayMCPackk"
+    # API: https://api.github.com/repos/{owner}/{repo}/releases/latest
+
+# 图标文件(必须)
+# 请在同目录下放置 icon.png 文件
+icon: "icon.png"

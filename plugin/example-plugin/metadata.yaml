@@ -1,0 +1,32 @@
+# MRE 插件示例
+# 这是一个插件的数据示例文件
+
+# 插件名称
+name: "示例插件"
+
+# 作者信息
+author: "Little_100"
+
+# 插件版本
+version: "1.0.0"
+
+# 插件描述
+description: "这是一个示例插件，展示如何为 MRE 创建插件"
+
+# 仓库信息 至少填写一个 可以同时填写两个
+repository:
+  # Gitee 仓库
+  gitee:
+    owner: "little_100"
+    repo: "example-plugin"
+    # API: https://gitee.com/api/v5/repos/{owner}/{repo}/releases/latest
+  
+  # GitHub 仓库
+  github:
+    owner: "Little-100"
+    repo: "example-plugin"
+    # API: https://api.github.com/repos/{owner}/{repo}/releases/latest
+
+# 图标文件(必须)
+# 请在同目录下放置 icon.png 文件
+icon: "icon.png"
