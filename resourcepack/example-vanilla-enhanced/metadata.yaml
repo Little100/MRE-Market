@@ -25,12 +25,14 @@ repository:
   gitee:
     owner: "little_100"
     repo: "example-resourcepack"
+    assets_name: "example-resourcepack" # 自动加上zip后缀 不需要填写 如果找不到zip文件直接无视
     # API: https://gitee.com/api/v5/repos/{owner}/{repo}/releases/latest
   
   # GitHub 仓库
   github:
     owner: "Little-100"
     repo: "example-resourcepack"
+    assets_name: "example-resourcepack" # 自动加上zip后缀 不需要填写 如果找不到zip文件直接无视
     # API: https://api.github.com/repos/{owner}/{repo}/releases/latest
 
 # 图标文件(必须)

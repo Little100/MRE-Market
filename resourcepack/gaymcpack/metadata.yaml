@@ -21,6 +21,7 @@ repository:
   github:
     owner: "Little-100"
     repo: "https://github.com/Little100/GayMCPack"
+    assets_name: "GayMCPack" # 自动加上zip后缀 不需要填写 如果找不到zip文件直接无视
     # API: https://api.github.com/repos/{owner}/{repo}/releases/latest
 
 # 图标文件(必须)
